@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStart | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-800">
+    <header class="sticky top-0 z-50 border-b border-slate-800 bg-slate-950 text-white shadow-lg">
+        <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
+            <a href="index.html" class="text-2xl font-extrabold tracking-tight transition duration-300 hover:text-cyan-300">
+                TechStart
+            </a>
+
+            <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+                <a href="index.html" class="nav-link active-nav">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="mx-auto grid min-h-[calc(100vh-156px)] max-w-6xl items-center gap-10 px-4 py-12 lg:grid-cols-[1fr_1.05fr] lg:py-16">
+        <section class="space-y-6">
+            <p class="text-sm font-bold uppercase tracking-[0.22em] text-cyan-700">Modern web solutions</p>
+            <h1 class="max-w-3xl text-4xl font-extrabold leading-tight tracking-tight text-slate-950 sm:text-5xl">
+                Welcome to <span class="text-cyan-700">TechStart</span>
+            </h1>
+            <p class="max-w-2xl text-lg leading-8 text-slate-600">
+                We build responsive digital experiences that help growing teams launch faster, communicate clearly, and turn bold ideas into polished products.
+            </p>
+            <div class="flex flex-wrap gap-3">
+                <a href="contact.html" class="btn-primary">Start a Project</a>
+                <a href="about.html" class="btn-secondary">Learn More</a>
+            </div>
+        </section>
+
+        <section class="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-xl">
+            <img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=80"
+                alt="Modern collaborative workspace"
+                class="h-72 w-full object-cover transition duration-700 ease-out hover:scale-105 sm:h-96"
+            >
+        </section>
+    </main>
+
+    <footer class="border-t border-slate-800 bg-slate-950 py-6 text-slate-400">
+        <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 text-center text-sm sm:flex-row sm:items-center sm:justify-between sm:text-left">
+            <p>&copy; 2026 TechStart. All rights reserved.</p>
+            <p>Designed with HTML, CSS, and Tailwind CSS.</p>
+        </div>
+    </footer>
+</body>
+</html>

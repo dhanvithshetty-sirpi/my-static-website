@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStart | Contact</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-800">
+    <header class="sticky top-0 z-50 border-b border-slate-800 bg-slate-950 text-white shadow-lg">
+        <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
+            <a href="index.html" class="text-2xl font-extrabold tracking-tight transition duration-300 hover:text-cyan-300">
+                TechStart
+            </a>
+
+            <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active-nav">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="mx-auto grid min-h-[calc(100vh-156px)] max-w-6xl items-center gap-10 px-4 py-12 lg:grid-cols-[0.85fr_1fr] lg:py-16">
+        <section class="space-y-4">
+            <p class="text-sm font-bold uppercase tracking-[0.22em] text-cyan-700">Contact us</p>
+            <h1 class="text-4xl font-extrabold tracking-tight text-slate-950 sm:text-5xl">Let's Build Something</h1>
+            <p class="max-w-xl text-lg leading-8 text-slate-600">
+                Tell us what you want to create. We will review your message and get back to you with the next steps.
+            </p>
+        </section>
+
+        <section class="rounded-lg border border-slate-200 bg-white p-6 shadow-xl sm:p-8">
+            <form action="#" method="post" class="space-y-5">
+                <div>
+                    <label for="name" class="form-label">Name</label>
+                    <input id="name" name="name" type="text" required class="form-field" placeholder="Your name">
+                </div>
+
+                <div>
+                    <label for="email" class="form-label">Email</label>
+                    <input id="email" name="email" type="email" required class="form-field" placeholder="you@example.com">
+                </div>
+
+                <div>
+                    <label for="message" class="form-label">Message</label>
+                    <textarea id="message" name="message" rows="5" required class="form-field resize-y" placeholder="Write your message"></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary w-full">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="border-t border-slate-800 bg-slate-950 py-6 text-slate-400">
+        <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 text-center text-sm sm:flex-row sm:items-center sm:justify-between sm:text-left">
+            <p>&copy; 2026 TechStart. All rights reserved.</p>
+            <p>Designed with HTML, CSS, and Tailwind CSS.</p>
+        </div>
+    </footer>
+</body>
+</html>

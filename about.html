@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStart | About</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-800">
+    <header class="sticky top-0 z-50 border-b border-slate-800 bg-slate-950 text-white shadow-lg">
+        <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
+            <a href="index.html" class="text-2xl font-extrabold tracking-tight transition duration-300 hover:text-cyan-300">
+                TechStart
+            </a>
+
+            <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link active-nav">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="mx-auto min-h-[calc(100vh-156px)] max-w-5xl px-4 py-12 lg:py-16">
+        <section class="mb-10 space-y-4">
+            <p class="text-sm font-bold uppercase tracking-[0.22em] text-cyan-700">About our company</p>
+            <h1 class="text-4xl font-extrabold tracking-tight text-slate-950 sm:text-5xl">Who We Are</h1>
+            <p class="max-w-3xl text-lg leading-8 text-slate-600">
+                TechStart is a creative frontend studio focused on clean code, thoughtful interfaces, and reliable static websites. Our team blends design sense with practical engineering so every page feels polished, fast, and easy to use.
+            </p>
+        </section>
+
+        <div class="grid gap-6 md:grid-cols-3">
+            <section class="content-card md:col-span-2">
+                <h2 class="mb-3 text-2xl font-bold text-slate-950">Company Information</h2>
+                <p class="leading-7 text-slate-600">
+                    We partner with startups, local businesses, and student teams to create responsive websites that communicate clearly across devices. From structure and spacing to typography and navigation, we care about the small details that make a website feel trustworthy.
+                </p>
+            </section>
+
+            <section class="content-card bg-cyan-700 text-white">
+                <h2 class="mb-3 text-2xl font-bold">Our Mission</h2>
+                <p class="leading-7 text-cyan-50">
+                    To make modern web experiences accessible, maintainable, and beautiful for every organization ready to grow online.
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="border-t border-slate-800 bg-slate-950 py-6 text-slate-400">
+        <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 text-center text-sm sm:flex-row sm:items-center sm:justify-between sm:text-left">
+            <p>&copy; 2026 TechStart. All rights reserved.</p>
+            <p>Designed with HTML, CSS, and Tailwind CSS.</p>
+        </div>
+    </footer>
+</body>
+</html>
